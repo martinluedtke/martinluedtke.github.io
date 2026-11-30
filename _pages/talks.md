@@ -12,7 +12,7 @@ author_profile: true
 
 {% endif %}
 
-  * November 2026: Rational points consortium meeting\
+  * November 2026: Rational points consortium meeting, Groningen\
     Rational points via fundamental groups ([Slides](/files/groningen2026.pdf))
 
   * June 2026: Oberseminar Algebra, Oldenburg\
